@@ -1,0 +1,6 @@
+{
+  "name": "Polyane Mirella Advocacia",
+  "description": "Site para a advogada Polyane Mirella, focando em converter clientes via WhatsApp, utilizando técnicas de Marketing e UX design.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
